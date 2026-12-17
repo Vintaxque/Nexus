@@ -8,10 +8,6 @@ import platform
 import getpass
 from datetime import datetime
 
-# ============================================================
-# NEXUS v1.0 // EXPERIMENTAL ARTIFICIAL INTELLIGENCE CORE
-# Built with Python. No external libraries required.
-# ============================================================
 
 # Terminal colors (ANSI)
 GREEN = "\033[92m"
